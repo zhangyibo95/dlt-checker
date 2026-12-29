@@ -2,6 +2,9 @@ const $=id=>document.getElementById(id);
 const key='dlt-four-v2';
 let page=0,selected=0;
 const local=location.hostname==='127.0.0.1' || location.hostname==='localhost';
+const liveUrl=document.querySelector('meta[name="draw-endpoint"]').content;
+const hasWorker=/^https:\/\/dlt-live-zhangyibo95\.[a-z0-9-]+\.workers\.dev\/draws$/.test(liveUrl);
+let cooldown=0;
 let data,loading=false,offline=false;
 const pad=n=>String(n).padStart(2,'0');
 const cash=n=>'¥'+n.toLocaleString('zh-CN');
@@ -88,7 +91,7 @@ function stats(){
 function render(){
   const time=new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false});
   $('updated').textContent=(offline?'缓存于 ':'同步于 ')+time;
-  $('sync').textContent='数据同步于 '+time+'（北京时间）'+(local?'':' · 定时更新，开奖后可能延迟');
+  $('sync').textContent='数据同步于 '+time+'（北京时间）';
   const warnings=[];
   if(offline) warnings.push('更新失败，以下为上次缓存（'+time+'），可能不是最新一期。');
   const now=new Date(Date.now()+8*3600000);
@@ -102,28 +105,54 @@ function render(){
   stats();
   show(0);
 }
+async function getDraws(url,timeout){
+  const res=await fetch(url,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(timeout)});
+  if(!res.ok)throw Error('查询失败');
+  const next=await res.json();
+  if(next.draws?.length!==50 || !Number.isFinite(next.checked) ||
+    next.draws.some(d=>!/^\d{5}$/.test(d.id)||!/^\d{4}-\d{2}-\d{2}$/.test(d.date)||
+    !/^https:\/\/api\.js-lottery\.com\/cms\/post-\d+\.html$/.test(d.link)||
+    d.nums?.length!==7||!d.nums.every(Number.isInteger)||d.rows?.length!==4||
+    d.rows.some(r=>!Number.isInteger(r.f)||!Number.isInteger(r.b)||!Number.isInteger(r.level)||
+      r.ticket?.length!==7||!r.ticket.every(Number.isInteger)||r.hits?.length!==7||
+      (r.amount!=null&&!Number.isFinite(r.amount)))))throw Error('数据异常');
+  if(data&&next.draws[0].date<data.draws[0].date)throw Error('较旧的期号');
+  return next;
+}
 async function refresh(manual=false){
   if(loading)return;
+  const live=manual&&!local&&hasWorker;
+  if(live && Date.now()<cooldown){
+    $('feedback').textContent='刚刚已查询，请在 '+Math.ceil((cooldown-Date.now())/1000)+' 秒后重试。';
+    return;
+  }
   loading=true;
   $('refresh').disabled=true;
   const previous=data?.draws[0].id;
-  $('feedback').textContent='正在读取开奖数据…';
+  $('feedback').textContent=live||local?'正在查询体彩官网…':'正在读取开奖数据…';
   $('state').textContent='';
+  let fallback=false;
   try{
-    const res=await fetch(local?'/api/draws':'./draws.json?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(22000)});
-    if(!res.ok)throw Error();
-    const next=await res.json();
-    if(next.draws?.length!==50||data&&next.draws[0].date<data.draws[0].date)throw Error();
-    data=next;offline=false;
+    let next;
+    if(live){
+      try{
+        next=await getDraws(liveUrl,18000);
+        cooldown=Date.now()+30000;
+      }catch{fallback=true}
+    }
+    next??=await getDraws(local?'/api/draws':'./draws.json?t='+Date.now(),22000);
+    if(!data||next.draws[0].date>data.draws[0].date||next.checked>=data.checked)data=next;
+    offline=false;
     try{localStorage.setItem(key,JSON.stringify(data))}catch{}
   }catch{offline=true}
   finally{loading=false;$('refresh').disabled=false}
-  $('feedback').textContent=manual&&!offline?(previous===data.draws[0].id?'暂无新一期 · 当前已发布至第 ':'已更新至第 ')+data.draws[0].id+' 期':'';
+  $('feedback').textContent=manual&&!offline?(fallback?'实时查询失败，备用数据至第 ':previous===data.draws[0].id?'暂无新一期 · 当前第 ':'已更新至第 ')+data.draws[0].id+' 期':'';
   if(data) render();
   else $('state').textContent='暂时无法获取开奖数据，请检查网络后点击刷新，或通过下方官方公告核对。';
 }
 try{data=JSON.parse(localStorage.getItem(key));if(data){offline=true;render()}}catch{data=null}
-$('refresh').lastChild.textContent='刷新数据';
+$('refresh').lastChild.textContent=local||hasWorker?'刷新开奖':'刷新数据';
+$('mode').textContent=local||hasWorker?'手动刷新查询体彩官网，30 秒内复用结果':'网页刷新读取已发布数据';
 $('refresh').addEventListener('click',()=>refresh(true));
 refresh();
 window.addEventListener('pageshow',e=>{if(e.persisted)refresh()});

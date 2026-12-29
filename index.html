@@ -6,7 +6,8 @@
 <title>大乐透查奖 · 我的四注</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="./style.css?v=3">
-<script defer src="./app.js?v=3"></script>
+<meta name="draw-endpoint" content="WORKER_ENDPOINT">
+<script defer src="./app.js?v=4"></script>
 </head>
 <body id="dlt-board">
 <header><div class="wrap top">
@@ -46,6 +47,6 @@
 </section>
 </div>
 <footer><div id="sync"></div>按固定 4 注模拟核对，每期 12 元。兑奖以实际彩票和<a href="https://api.js-lottery.com/wfzq/dlt/data" target="_blank" rel="noopener">江苏体彩公告 ↗</a>为准。
-<p>网页刷新读取已发布数据 · <a href="https://github.com/zhangyibo95/dlt-checker/actions/workflows/pages.yml" target="_blank" rel="noopener">GitHub 同步后台 ↗</a></p></footer>
+<p><span id="mode"></span> · <a href="https://github.com/zhangyibo95/dlt-checker/actions/workflows/pages.yml" target="_blank" rel="noopener">GitHub 同步后台 ↗</a></p></footer>
 </main>
 </body></html>

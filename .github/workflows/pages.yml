@@ -30,6 +30,8 @@ jobs:
         run: node update.js || (sleep 10 && node update.js)
       - name: 保存变动并准备静态页面
         id: build
+        env:
+          LIVE_URL: ${{ vars.DLT_LIVE_URL }}
         run: |
           if ! git diff --quiet -- draws.json; then
             git config user.name 'github-actions[bot]'
@@ -40,6 +42,9 @@ jobs:
           fi
           mkdir site
           cp index.html app.js style.css site/
+          if [[ "$LIVE_URL" =~ ^https://dlt-live-zhangyibo95\.[a-z0-9-]+\.workers\.dev/draws$ ]]; then
+            sed -i "s|WORKER_ENDPOINT|$LIVE_URL|" site/index.html
+          fi
           cp synced.json site/draws.json
           echo "ready=true" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
