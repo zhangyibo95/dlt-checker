@@ -1,4 +1,5 @@
 import lottery from './lottery.cjs';
+import baseline from './draws.json' with {type:'json'};
 
 const site='https://zhangyibo95.github.io';
 const headers={
@@ -22,8 +23,8 @@ export default {
       // Reuse published historical amounts, but always check the official list and newest prize.
       const seed=await fetch(site+'/dlt-checker/draws.json',{signal:AbortSignal.timeout(3500)})
         .then(r=>r.ok?r.json():null).catch(()=>null);
-      const previous=seed?.draws?.length===50?seed:null;
-      const result=await lottery.check(previous);
+      const previous=seed?.draws?.length===50?seed:baseline;
+      const result=await lottery.check(previous,true);
       if(previous && result.draws[0].date<previous.draws[0].date)throw Error('stale');
       const json=JSON.stringify(result);
       ctx.waitUntil(cache.put(key,new Response(json,{headers:{

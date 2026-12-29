@@ -61,10 +61,15 @@ function parseMoney(html,draw) {
   }
   return money;
 }
-async function check(previous){
-  const pages=await Promise.all([1,2,3,4,5].map(async i=>parseList(await page(origin+
-    (i===1?'/wfzq/dlt/data':'/Lottery/_ListData?itemType=lo&pageIndex='+i)))));
-  const draws=pages.flat();
+async function check(previous,live=false){
+  const latest=async()=>parseList(await page(origin+'/wfzq/dlt/data'));
+  const first=await latest().catch(e=>{if(!live)throw e;return latest()});
+  const offset=previous?.draws.findIndex(d=>d.id===first.at(-1).id);
+  const reuse=live && first.length===10 && offset>=0 && previous.draws.length-offset>40;
+  const history=reuse?previous.draws.slice(offset+1,offset+41):
+    (await Promise.all([2,3,4,5].map(async i=>parseList(await page(origin+
+    '/Lottery/_ListData?itemType=lo&pageIndex='+i))))).flat();
+  const draws=first.concat(history);
   if(draws.length!==50 || draws.some((d,i)=>{
     if(!i)return false;
     const newer=draws[i-1];
@@ -74,7 +79,7 @@ async function check(previous){
   const queue=draws.filter(d=>d.rows.some(r=>r.level));
   async function fetchPrize(d){
     const cached=previous?.draws.find(p=>p.id===d.id && String(p.nums)===String(d.nums));
-    if(cached && d!==draws[0] && d.rows.every((r,i)=>!r.level ||
+    if(cached && (live||d!==draws[0]) && d.rows.every((r,i)=>!r.level ||
       (r.level===cached.rows[i]?.level && cached.rows[i].amount>0 && String(r.ticket)===String(cached.rows[i].ticket)))){
       d.rows=cached.rows;
       return;
