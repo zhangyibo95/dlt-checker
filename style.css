@@ -120,3 +120,27 @@ nav button:disabled{cursor:default;opacity:.42}
 #bars button{padding:0 .7px}
 #stats small{font-size:12px}
 }
+#edit,#save{border-radius:10px;padding:9px 15px;font-size:14px;font-weight:600}
+#edit{background:#e2f5ed;color:var(--green)}
+#save{background:var(--green);color:white}
+#edit:hover{background:#cef0de}
+#notice:not(:empty){font-size:13px;color:var(--green);margin-top:10px}
+dialog{width:min(490px,94vw);max-height:92dvh;border:0;border-radius:20px;color:var(--ink);padding:24px}
+dialog::backdrop{background:#08292388}
+dialog p{font-size:13px;color:var(--muted);margin:10px 0 14px}
+fieldset{display:grid;grid-template-columns:1.85fr 1fr;gap:12px;min-width:0;border:0;padding:0;margin:10px 0}
+legend{font-weight:600;padding:0}
+fieldset label{min-width:0;color:#b73e37;font-size:12px}
+fieldset label:last-child{color:#215fbe}
+fieldset input{width:100%;font:600 17px/1.4 'Segoe UI',sans-serif;background:#f7f9f8;color:var(--ink);border:1px solid #d4dfdc;border-radius:9px;margin:3px 0 0;padding:8px 10px}
+fieldset input:focus{outline:2px solid var(--green)}
+.controls{display:flex;align-items:center;gap:12px}
+.controls button{font-size:14px;white-space:nowrap}
+#defaults{margin-right:auto;color:var(--green);padding-left:0}
+#error{color:#ac3525;font-size:14px}
+@media(max-width:500px){
+dialog{padding:16px}
+fieldset{margin:8px 0;gap:8px}
+fieldset input{font-size:16px;padding:7px}
+.controls{gap:6px}
+}

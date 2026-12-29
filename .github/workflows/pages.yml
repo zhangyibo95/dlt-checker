@@ -41,7 +41,7 @@ jobs:
             git push
           fi
           mkdir site
-          cp index.html app.js style.css site/
+          cp index.html app.js rules.js style.css site/
           if [[ "$LIVE_URL" =~ ^https://dlt-live-zhangyibo95\.[a-z0-9-]+\.workers\.dev/draws$ ]]; then
             sed -i "s|WORKER_ENDPOINT|$LIVE_URL|" site/index.html
           fi

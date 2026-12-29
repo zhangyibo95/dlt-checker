@@ -1,23 +1,6 @@
 const origin = 'https://api.js-lottery.com';
 
-const tickets = [
-  [1,29,32,33,35,2,7], [2,11,12,32,34,4,8],
-  [1,2,9,16,30,2,5], [4,5,28,34,35,6,9]
-];
-function level(f,b) {
-  if(f===5) return 3-b;
-  if(f===4) return 5-b;
-  if(f===3) return 7-b;
-  if(f===2 && b>0) return 8-b;
-  return b===2 ? 7 : 0;
-}
-function compare(nums) {
-  return tickets.map(ticket=>{
-    const hits=ticket.map((n,i)=> (i<5?nums.slice(0,5):nums.slice(5)).includes(n));
-    const f=hits.slice(0,5).filter(Boolean).length, b=hits.slice(5).filter(Boolean).length;
-    return {ticket,hits,f,b,level:level(f,b)};
-  });
-}
+const {level,compare}=require('./rules.js');
 async function page(link) {
   const res=await fetch(link,{signal:AbortSignal.timeout(9500),headers:{'Cache-Control':'no-cache'}});
   if(!res.ok) throw Error('HTTP '+res.status);
@@ -45,6 +28,7 @@ function parseMoney(html,draw) {
   if(!text.includes('第'+draw.id+'期')||!nums||nums.split(' ').map(Number).join()!=draw.nums.join()) throw Error('公告不匹配');
   const money={};
   let current=0;
+  const added=new Set();
   for(const [row] of html.matchAll(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi)){
     const s=plain(row), title=s.match(/^([一二三四五六七])等奖/);
     if(title) current=' 一二三四五六七'.indexOf(title[1]);
@@ -52,12 +36,14 @@ function parseMoney(html,draw) {
     if(!current||!amount) continue;
     const val=Number(amount[1].replaceAll(',',''));
     if(title) money[current]=val;
-    else if(s.startsWith('追加')&&current<=2&&money[current]) money[current]+=val;
+    else if(s.startsWith('追加')&&current<=2&&money[current]&&!added.has(current)){
+      money[current]+=val;
+      added.add(current);
+    }
   }
   // No published add-on payout means no confirmed total for a floating prize.
   for(const k of [1,2]){
-    const block=text.split('一二'[k-1]+'等奖').at(-1).split('一二三'[k]+'等奖')[0];
-    if(!/追加\s*[\d,]+注\s*[\d,]+元/.test(block)) delete money[k];
+    if(!added.has(k)) delete money[k];
   }
   return money;
 }
@@ -76,18 +62,17 @@ async function check(previous,live=false){
     return newer.date<=d.date || (newer.date.slice(0,4)===d.date.slice(0,4)
       ? Number(newer.id)!==Number(d.id)+1 : !newer.id.endsWith('001'));
   }))throw Error('近50期开奖数据不连续');
-  const queue=draws.filter(d=>d.rows.some(r=>r.level));
+  const queue=draws.slice();
   async function fetchPrize(d){
     const cached=previous?.draws.find(p=>p.id===d.id && String(p.nums)===String(d.nums));
-    if(cached && (live||d!==draws[0]) && d.rows.every((r,i)=>!r.level ||
-      (r.level===cached.rows[i]?.level && cached.rows[i].amount>0 && String(r.ticket)===String(cached.rows[i].ticket)))){
-      d.rows=cached.rows;
-      return;
+    d.prizes=cached?.prizes||{};
+    if(!(live||d!==draws[0]) || ![3,4,5,6,7].every(k=>d.prizes[k]>0)){
+      try{
+        const prizes=parseMoney(await page(d.link),d);
+        d.prizes={...d.prizes,...prizes};
+      }catch(e){console.warn(d.id,e.message)}
     }
-    try{
-      const money=parseMoney(await page(d.link),d);
-      for(const r of d.rows) if(r.level) r.amount=money[r.level];
-    }catch(e){console.warn(d.id,e.message)}
+    d.rows=compare(d.nums,undefined,d.prizes);
   }
   await Promise.all(Array.from({length:4},async()=>{
     while(queue.length) await fetchPrize(queue.shift());

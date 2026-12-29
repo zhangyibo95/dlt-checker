@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>大乐透查奖 · 我的四注</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="./style.css?v=3">
+<link rel="stylesheet" href="./style.css?v=6">
 <meta name="draw-endpoint" content="WORKER_ENDPOINT">
 <!-- snapshot -->
-<script defer src="./app.js?v=5"></script>
+<script defer src="./rules.js?v=6"></script>
+<script defer src="./app.js?v=6"></script>
 </head>
 <body id="dlt-board">
 <header><div class="wrap top">
@@ -30,7 +31,8 @@
 </section>
 <div class="grid">
 <section class="panel">
-<div class="panelhead"><h2>我的 4 注</h2><small>单式 · 1 倍 · 全部追加</small></div>
+<div class="panelhead"><div><h2>我的 4 注</h2><small>单式 · 1 倍 · 全部追加</small></div><button id="edit">编辑号码</button></div>
+<div id="notice" role="status"></div>
 <div id="tickets"></div>
 <div class="legend"><i></i>实心球为命中号码 <span>前区 + 后区</span></div>
 </section>
@@ -50,4 +52,14 @@
 <footer><div id="sync"></div>按固定 4 注模拟核对，每期 12 元。兑奖以实际彩票和<a href="https://api.js-lottery.com/wfzq/dlt/data" target="_blank" rel="noopener">江苏体彩公告 ↗</a>为准。
 <p><span id="mode"></span> · <a href="https://github.com/zhangyibo95/dlt-checker/actions/workflows/pages.yml" target="_blank" rel="noopener">GitHub 同步后台 ↗</a></p></footer>
 </main>
+<dialog id="editor" aria-labelledby="editTitle">
+<form id="ticketForm">
+<h2 id="editTitle">编辑 4 注号码</h2>
+<p>每注前区选 5 个（01–35），后区选 2 个（01–12）。同一区内不能重复，号码间用空格或逗号分隔。</p>
+<div id="fields"></div>
+<div id="error" role="alert"></div>
+<p>仅保存在此浏览器。保存后，近 50 期会按新号码重新模拟，每期仍为 12 元。</p>
+<div class="controls"><button type="button" id="defaults">恢复默认</button><button type="button" id="cancel">取消</button><button id="save">保存并重算</button></div>
+</form>
+</dialog>
 </body></html>

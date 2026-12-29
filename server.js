@@ -3,7 +3,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const url = 'http://127.0.0.1:32719';
 const {level,check,parseMoney,parseList}=require('./lottery.cjs');
-const types={'/index.html':'text/html','/style.css':'text/css','/app.js':'text/javascript'};
+const types={'/index.html':'text/html','/style.css':'text/css','/app.js':'text/javascript','/rules.js':'text/javascript'};
 let pending;
 const server=http.createServer(async(req,res)=>{
   res.setHeader('Cache-Control','no-store');

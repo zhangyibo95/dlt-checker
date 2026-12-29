@@ -1,5 +1,7 @@
 const $=id=>document.getElementById(id);
-const key='dlt-four-v2';
+const key='dlt-four-v3';
+const ticketKey='dlt-my-tickets-v1';
+let chosen=tickets;
 let page=0,selected=0;
 const local=location.hostname==='127.0.0.1' || location.hostname==='localhost';
 const liveUrl=document.querySelector('meta[name="draw-endpoint"]').content;
@@ -8,6 +10,59 @@ let cooldown=0;
 let data,loading=false,offline=false;
 const pad=n=>String(n).padStart(2,'0');
 const cash=n=>'¥'+n.toLocaleString('zh-CN');
+function parseGroup(value,count,max){
+  const parts=value.trim().split(/[\s,，、]+/);
+  if(parts.length!==count||parts.some(s=>!/^\d{1,2}$/.test(s)||+s<1||+s>max))
+    throw Error('请输入 '+count+' 个 01–'+max+' 的号码');
+  const group=parts.map(Number);
+  if(new Set(group).size!==count)throw Error('同一区内不能有重复号码');
+  return group.sort((a,b)=>a-b);
+}
+try{
+  const saved=JSON.parse(localStorage.getItem(ticketKey));
+  if(Array.isArray(saved)&&saved.length===4)chosen=saved.map(t=>[
+    ...parseGroup(t.slice(0,5).join(' '),5,35),...parseGroup(t.slice(5).join(' '),2,12)
+  ]);
+}catch{}
+function fill(list){
+  $('fields').innerHTML=list.map((t,i)=>
+    '<fieldset><legend>第 '+(i+1)+' 注</legend>'+
+    '<label>前区<input autocomplete="off" value="'+t.slice(0,5).map(pad).join(' ')+'"></label>'+
+    '<label>后区<input autocomplete="off" value="'+t.slice(5).map(pad).join(' ')+'"></label></fieldset>').join('');
+  $('error').textContent='';
+}
+$('edit').onclick=()=>{
+  fill(chosen);
+  $('editor').showModal();
+  $('fields').querySelector('input').select();
+};
+$('cancel').onclick=()=>$('editor').close();
+$('defaults').onclick=()=>{
+  fill(tickets);
+  $('error').textContent='已填入默认号码，保存后生效。';
+};
+$('ticketForm').onsubmit=e=>{
+  e.preventDefault();
+  const fields=[...$('fields').querySelectorAll('input')];
+  const next=[];
+  for(const [i,input] of fields.entries()){
+    const back=i%2===1, row=Math.floor(i/2);
+    if(!back)next.push([]);
+    try{next[row].push(...parseGroup(input.value,back?2:5,back?12:35))}
+    catch(err){
+      $('error').textContent='第 '+(row+1)+' 注'+(back?'后区':'前区')+'，'+err.message;
+      input.focus();
+      return;
+    }
+  }
+  try{localStorage.setItem(ticketKey,JSON.stringify(next))}
+  catch{$('error').textContent='当前浏览器无法保存，请允许本地存储后重试。';return}
+  chosen=next;
+  $('editor').close();
+  $('feedback').textContent='';
+  render(selected);
+  $('notice').textContent='已保存，近 50 期已重新计算。';
+};
 function total(d){
   const wins=d.rows.filter(r=>r.level);
   return wins.some(r=>!Number.isFinite(r.amount))?null:wins.reduce((s,r)=>s+r.amount,0);
@@ -88,7 +143,8 @@ function stats(){
     return bar;
   }).reverse());
 }
-function render(){
+function render(index=0){
+  for(const d of data.draws)d.rows=compare(d.nums,chosen,d.prizes);
   const time=new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false});
   $('updated').textContent=(offline?'缓存于 ':'同步于 ')+time;
   $('sync').textContent='数据同步于 '+time+'（北京时间）';
@@ -100,10 +156,10 @@ function render(){
   if(data.draws[0].date<now.toISOString().slice(0,10)) warnings.push('最近一个常规开奖日的结果尚未同步，可能有延迟或休市。请核对期号。');
   if(data.draws.some(d=>total(d)===null)) warnings.push('部分奖金待核实，请查看对应的官方公告。');
   $('state').textContent=warnings.join(' ');
-  page=0;
+  page=Math.floor(index/10);
   $('wins').checked=false;
   stats();
-  show(0);
+  show(index);
 }
 async function getDraws(url,timeout){
   const res=await fetch(url,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(timeout)});
