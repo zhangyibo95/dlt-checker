@@ -140,7 +140,7 @@ async function refresh(manual=false){
         cooldown=Date.now()+30000;
       }catch{fallback=true}
     }
-    next??=await getDraws(local?'/api/draws':'./draws.json?t='+Date.now(),22000);
+    next??=await getDraws(local?'/api/draws':'./draws.json',local?22000:8000);
     if(!data||next.draws[0].date>data.draws[0].date||next.checked>=data.checked)data=next;
     offline=false;
     try{localStorage.setItem(key,JSON.stringify(data))}catch{}
@@ -154,6 +154,11 @@ try{data=JSON.parse(localStorage.getItem(key));if(data){offline=true;render()}}c
 $('refresh').lastChild.textContent=local||hasWorker?'刷新开奖':'刷新数据';
 $('mode').textContent=local||hasWorker?'手动刷新查询体彩官网，30 秒内复用结果':'网页刷新读取已发布数据';
 $('refresh').addEventListener('click',()=>refresh(true));
-refresh();
+if(!local && $('snapshot')){
+  const initial=JSON.parse($('snapshot').textContent);
+  if(!data||initial.checked>=data.checked)data=initial;
+  offline=false;
+  render();
+}else refresh();
 window.addEventListener('pageshow',e=>{if(e.persisted)refresh()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(!data||Date.now()-data.checked>60000))refresh()});

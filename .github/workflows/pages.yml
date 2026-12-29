@@ -46,6 +46,7 @@ jobs:
             sed -i "s|WORKER_ENDPOINT|$LIVE_URL|" site/index.html
           fi
           cp synced.json site/draws.json
+          node -e "const fs=require('fs'),file='site/index.html',json=fs.readFileSync('synced.json','utf8'); if(json.includes('<')) throw Error('Invalid snapshot'); fs.writeFileSync(file,fs.readFileSync(file,'utf8').replace('<!-- snapshot -->',()=>'<script id=snapshot type=application/json>'+json+'</script>'))"
           echo "ready=true" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         if: steps.build.outputs.ready
