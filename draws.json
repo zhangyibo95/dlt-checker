@@ -42,56 +42,56 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -100,11 +100,11 @@
             false,
             false,
             false,
-            false,
+            true,
             false
           ],
           "f": 0,
-          "b": 0,
+          "b": 1,
           "level": 0
         }
       ]
@@ -150,34 +150,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
             false,
@@ -194,20 +171,43 @@
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            true,
+            false,
             true,
             false,
             false,
-            true,
             false,
             true
           ],
@@ -259,38 +259,14 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            true,
-            false,
-            false,
-            false,
-            false,
-            true,
-            true
-          ],
-          "f": 1,
-          "b": 2,
-          "level": 7,
-          "amount": 5
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
-            false,
+            true,
             false,
             false,
             true,
@@ -298,18 +274,41 @@
             false,
             false
           ],
-          "f": 1,
+          "f": 2,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -368,57 +367,56 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            true,
-            true,
-            false,
-            true,
-            false,
-            false,
-            true
-          ],
-          "f": 3,
-          "b": 1,
-          "level": 6,
-          "amount": 18
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
-            false,
-            false,
+            true,
+            true,
             false,
             false,
             false,
             false,
             false
           ],
-          "f": 0,
+          "f": 2,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -477,11 +475,34 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
+            12,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
             30,
-            5,
-            12
+            2,
+            5
           ],
           "hits": [
             false,
@@ -498,35 +519,12 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            true,
-            false,
-            false,
-            true
-          ],
-          "f": 1,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -585,41 +583,18 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            true,
-            false,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 1,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
             false,
-            false,
-            false,
-            false,
             true,
+            false,
+            false,
+            false,
             false,
             false
           ],
@@ -629,13 +604,13 @@
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
@@ -648,6 +623,29 @@
           ],
           "f": 0,
           "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "f": 0,
+          "b": 1,
           "level": 0
         }
       ]
@@ -693,17 +691,40 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
             false,
             false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
             true,
+            false,
+            false,
+            false,
             false,
             false,
             false
@@ -714,49 +735,27 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 0,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
-            false,
-            false,
-            false,
+            true,
             false,
             true,
             false,
+            false,
+            true,
             false
           ],
-          "f": 1,
-          "b": 0,
-          "level": 0
+          "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
         }
       ]
     },
@@ -801,70 +800,71 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
             false,
-            false,
+            true,
             false,
             true,
             false,
             true
           ],
-          "f": 1,
+          "f": 2,
           "b": 1,
-          "level": 0
+          "level": 7,
+          "amount": 5
         }
       ]
     },
@@ -909,69 +909,70 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            true,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            true,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 2,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
             false,
             false,
-            false,
-            false,
             true,
+            false,
+            false,
             false
           ],
-          "f": 0,
-          "b": 1,
+          "f": 1,
+          "b": 0,
           "level": 0
         }
       ]
@@ -1017,63 +1018,62 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            true,
-            false,
-            false,
-            false,
-            false,
-            true,
-            true
-          ],
-          "f": 1,
-          "b": 2,
-          "level": 7,
-          "amount": 5
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
+            true,
             false,
-            false,
-            false,
+            true,
             false,
             false,
             false,
             false
           ],
-          "f": 0,
+          "f": 2,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
-            false,
             true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            true,
+            false,
+            false,
             false,
             false,
             false,
@@ -1126,11 +1126,34 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
+            12,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
             30,
-            5,
-            12
+            2,
+            5
           ],
           "hits": [
             false,
@@ -1138,8 +1161,8 @@
             false,
             false,
             false,
-            true,
-            false
+            false,
+            true
           ],
           "f": 0,
           "b": 1,
@@ -1147,36 +1170,12 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
-          ],
-          "hits": [
-            true,
-            false,
-            false,
-            true,
-            false,
-            true,
-            false
-          ],
-          "f": 2,
-          "b": 1,
-          "level": 7,
-          "amount": 5
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -1235,11 +1234,34 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
+            12,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "f": 0,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
             30,
-            5,
-            12
+            2,
+            5
           ],
           "hits": [
             false,
@@ -1256,48 +1278,24 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
-          ],
-          "hits": [
-            false,
-            true,
-            true,
-            true,
-            false,
-            false,
-            false
-          ],
-          "f": 3,
-          "b": 0,
-          "level": 7,
-          "amount": 7
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
-            false,
+            true,
             false,
             false,
             false,
             true,
             false
           ],
-          "f": 0,
+          "f": 1,
           "b": 1,
           "level": 0
         }
@@ -1344,11 +1342,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -1356,57 +1354,57 @@
             false,
             false,
             false,
-            true,
+            false,
             false
           ],
           "f": 0,
-          "b": 1,
+          "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
+            true,
+            false,
+            false,
             false,
             false,
             true,
-            true,
-            true,
-            false,
-            false
+            true
           ],
-          "f": 3,
-          "b": 0,
+          "f": 1,
+          "b": 2,
           "level": 7,
           "amount": 7
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
-            true,
+            false,
             false,
             false,
             false,
             false,
             false
           ],
-          "f": 1,
+          "f": 0,
           "b": 0,
           "level": 0
         }
@@ -1453,56 +1451,57 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -1510,14 +1509,13 @@
             false,
             true,
             false,
-            true,
-            true,
+            false,
+            false,
             false
           ],
-          "f": 2,
-          "b": 1,
-          "level": 7,
-          "amount": 5
+          "f": 1,
+          "b": 0,
+          "level": 0
         }
       ]
     },
@@ -1562,34 +1560,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
             false,
@@ -1606,24 +1581,47 @@
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
             false,
             false,
-            true,
+            false,
             false,
             false,
             false
           ],
-          "f": 1,
+          "f": 0,
           "b": 0,
           "level": 0
         }
@@ -1670,11 +1668,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -1691,49 +1689,50 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            true,
+            false,
             false,
             false,
             false,
             true,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
             true
           ],
-          "f": 0,
-          "b": 1,
-          "level": 0
+          "f": 1,
+          "b": 2,
+          "level": 7,
+          "amount": 5
         }
       ]
     },
@@ -1778,35 +1777,57 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
             true,
             false,
             true,
+            false,
+            false,
+            false
+          ],
+          "f": 2,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
             true,
             false,
             false
           ],
-          "f": 3,
+          "f": 1,
           "b": 0,
-          "level": 7,
-          "amount": 5
+          "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
           ],
           "hits": [
             false,
@@ -1818,29 +1839,6 @@
             true
           ],
           "f": 0,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
-          ],
-          "hits": [
-            false,
-            true,
-            false,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 1,
           "b": 1,
           "level": 0
         }
@@ -1887,56 +1885,57 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            true,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            true,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "f": 3,
+          "b": 0,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -1944,12 +1943,12 @@
             false,
             false,
             false,
-            false,
-            false,
+            true,
+            true,
             false
           ],
-          "f": 0,
-          "b": 0,
+          "f": 1,
+          "b": 1,
           "level": 0
         }
       ]
@@ -1995,11 +1994,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             true,
@@ -2007,44 +2006,45 @@
             false,
             false,
             false,
-            false,
+            true,
             false
           ],
           "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            true,
-            false
-          ],
-          "f": 0,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -2104,11 +2104,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -2125,48 +2125,48 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
+            true,
             false,
             false,
             false,
             false,
-            false,
-            false,
+            true,
             false
           ],
-          "f": 0,
-          "b": 0,
+          "f": 1,
+          "b": 1,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
             true,
-            false,
-            false,
-            false,
-            false,
-            false,
             false
           ],
-          "f": 1,
-          "b": 0,
+          "f": 0,
+          "b": 1,
           "level": 0
         }
       ]
@@ -2212,69 +2212,70 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            true,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            true,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
             false,
-            true,
             false,
             false,
-            true,
+            false,
+            false,
             false
           ],
-          "f": 1,
-          "b": 1,
+          "f": 0,
+          "b": 0,
           "level": 0
         }
       ]
@@ -2320,41 +2321,18 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            true,
-            false,
-            false,
-            true
-          ],
-          "f": 1,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
+            false,
+            false,
+            false,
+            false,
             true,
-            false,
-            false,
-            false,
-            false,
             false,
             false
           ],
@@ -2364,12 +2342,35 @@
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -2428,11 +2429,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -2441,45 +2442,21 @@
             false,
             false,
             false,
-            true
+            false
           ],
           "f": 0,
-          "b": 1,
+          "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            true,
-            true,
-            true,
-            false,
-            false,
-            false
-          ],
-          "f": 3,
-          "b": 0,
-          "level": 7,
-          "amount": 5
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
@@ -2491,6 +2468,29 @@
             false
           ],
           "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
           "b": 0,
           "level": 0
         }
@@ -2537,34 +2537,58 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
             true,
             false,
+            false,
             true,
+            true,
+            false
+          ],
+          "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
             false,
             false,
             false
           ],
-          "f": 2,
+          "f": 0,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
           ],
           "hits": [
             false,
@@ -2579,29 +2603,6 @@
           "b": 1,
           "level": 7,
           "amount": 5
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
         }
       ]
     },
@@ -2646,17 +2647,17 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
             false,
-            false,
             true,
+            false,
             false,
             false,
             false
@@ -2667,47 +2668,47 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
             false,
             false,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 0,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
-          ],
-          "hits": [
-            false,
-            false,
-            true,
             false,
             false,
             false,
             false
           ],
-          "f": 1,
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
           "b": 0,
           "level": 0
         }
@@ -2754,11 +2755,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -2775,13 +2776,13 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
@@ -2798,24 +2799,24 @@
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
             false,
-            true,
+            false,
             false,
             false,
             false,
             true
           ],
-          "f": 1,
+          "f": 0,
           "b": 1,
           "level": 0
         }
@@ -2862,71 +2863,70 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
             false,
+            true,
             false,
-            true,
-            true,
+            false,
             false,
             true
           ],
-          "f": 2,
+          "f": 1,
           "b": 1,
-          "level": 7,
-          "amount": 5
+          "level": 0
         }
       ]
     },
@@ -2971,38 +2971,14 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            true,
-            false,
-            true,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 2,
-          "b": 1,
-          "level": 7,
-          "amount": 7
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
-            false,
+            true,
             false,
             false,
             false,
@@ -3010,18 +2986,41 @@
             false,
             false
           ],
-          "f": 0,
+          "f": 1,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -3080,56 +3079,56 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            true,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            true,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "f": 0,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -3138,11 +3137,11 @@
             false,
             false,
             false,
-            true,
+            false,
             false
           ],
           "f": 0,
-          "b": 1,
+          "b": 0,
           "level": 0
         }
       ]
@@ -3188,11 +3187,57 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
+            12,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
             30,
+            2,
+            5
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
             5,
-            12
+            28,
+            34,
+            35,
+            6,
+            9
           ],
           "hits": [
             false,
@@ -3204,52 +3249,6 @@
             false
           ],
           "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            true,
-            false,
-            false,
-            true,
-            false
-          ],
-          "f": 1,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
-          ],
-          "hits": [
-            false,
-            true,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
           "b": 0,
           "level": 0
         }
@@ -3296,11 +3295,34 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
+            12,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
             30,
-            5,
-            12
+            2,
+            5
           ],
           "hits": [
             false,
@@ -3317,48 +3339,24 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
-          ],
-          "hits": [
-            true,
-            false,
-            true,
-            false,
-            false,
-            true,
-            false
-          ],
-          "f": 2,
-          "b": 1,
-          "level": 7,
-          "amount": 5
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
             false,
             false,
-            true,
+            false,
             false,
             false,
             false
           ],
-          "f": 1,
+          "f": 0,
           "b": 0,
           "level": 0
         }
@@ -3405,56 +3403,56 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            true,
-            false,
-            false,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 1,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
-            false,
-            false,
+            true,
             false,
             false,
             true,
+            false,
             false,
             false
           ],
-          "f": 1,
+          "f": 2,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 2,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -3463,11 +3461,11 @@
             false,
             false,
             false,
-            false,
+            true,
             false
           ],
           "f": 0,
-          "b": 0,
+          "b": 1,
           "level": 0
         }
       ]
@@ -3513,34 +3511,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 0,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
             false,
@@ -3557,13 +3532,13 @@
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
@@ -3571,10 +3546,33 @@
             false,
             false,
             false,
-            false,
+            true,
             false
           ],
           "f": 0,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
           "b": 0,
           "level": 0
         }
@@ -3621,56 +3619,56 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
             false,
-            true,
-            true,
+            false,
+            false,
             false,
             false,
             false
           ],
-          "f": 2,
+          "f": 0,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
             false,
+            true,
             false,
             false,
             false,
-            false,
-            true
+            false
           ],
-          "f": 0,
-          "b": 1,
+          "f": 1,
+          "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -3678,11 +3676,11 @@
             false,
             false,
             false,
-            false,
+            true,
             false,
             false
           ],
-          "f": 0,
+          "f": 1,
           "b": 0,
           "level": 0
         }
@@ -3730,57 +3728,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
-            28,
-            8,
-            9
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -3793,6 +3745,52 @@
           ],
           "f": 2,
           "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false
+          ],
+          "f": 1,
+          "b": 1,
           "level": 0
         }
       ]
@@ -3838,68 +3836,68 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
-            false,
-            false,
             false,
             false,
             true,
-            false,
-            true
-          ],
-          "f": 1,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
             false,
             false,
             false,
             false
           ],
-          "f": 0,
+          "f": 1,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
             false,
-            true,
+            false,
             false,
             false,
             false,
             true
           ],
-          "f": 1,
+          "f": 0,
           "b": 1,
           "level": 0
         }
@@ -3946,11 +3944,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             true,
@@ -3967,40 +3965,40 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
-            false,
             false,
             true,
             false,
             false,
             false,
-            true
+            false,
+            false
           ],
           "f": 1,
-          "b": 1,
+          "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
-            false,
             true,
+            false,
             false,
             false,
             false,
@@ -4054,16 +4052,39 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
             false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
             true,
+            false,
+            false,
             false,
             false,
             false,
@@ -4075,35 +4096,12 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
-          ],
-          "hits": [
-            true,
-            true,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 2,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -4162,11 +4160,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -4183,47 +4181,47 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
             false,
             false,
-            true,
-            true,
+            false,
+            false,
             false,
             false
           ],
-          "f": 2,
+          "f": 0,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
-            true,
+            false,
             false,
             false,
             false,
             false,
             false
           ],
-          "f": 1,
+          "f": 0,
           "b": 0,
           "level": 0
         }
@@ -4270,56 +4268,56 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            true,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            true,
-            false,
-            false,
-            false,
-            true,
-            false,
-            false
-          ],
-          "f": 2,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -4327,11 +4325,11 @@
             false,
             false,
             false,
-            false,
+            true,
             false,
             true
           ],
-          "f": 0,
+          "f": 1,
           "b": 1,
           "level": 0
         }
@@ -4378,69 +4376,70 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
+            12,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "f": 2,
+          "b": 2,
+          "level": 6,
+          "amount": 18
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
             30,
-            5,
-            12
+            2,
+            5
           ],
           "hits": [
             false,
             false,
             false,
-            false,
+            true,
             false,
             false,
             false
           ],
-          "f": 0,
+          "f": 1,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            true,
-            false
-          ],
-          "f": 0,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
             false,
+            false,
             true,
             false,
             false,
-            true,
             false
           ],
           "f": 1,
-          "b": 1,
+          "b": 0,
           "level": 0
         }
       ]
@@ -4486,11 +4485,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -4498,45 +4497,22 @@
             false,
             false,
             false,
-            false,
+            true,
             false
           ],
           "f": 0,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            true,
-            false,
-            false,
-            false,
-            true,
-            false
-          ],
-          "f": 1,
           "b": 1,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             true,
@@ -4548,6 +4524,29 @@
             false
           ],
           "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "f": 2,
           "b": 0,
           "level": 0
         }
@@ -4594,62 +4593,61 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             true,
             false,
+            false,
+            false,
+            false,
             true,
+            false
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            true,
+            false,
             false,
             false,
             false,
             false
           ],
-          "f": 2,
+          "f": 1,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
-          ],
-          "hits": [
-            false,
-            true,
-            false,
-            false,
-            false,
-            true,
-            true
-          ],
-          "f": 1,
-          "b": 2,
-          "level": 7,
-          "amount": 7
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
-            true,
             false,
+            true,
             false,
             false,
             false,
@@ -4703,69 +4701,69 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
             false,
             false,
+            false,
+            false,
             true,
+            false
+          ],
+          "f": 0,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
             false,
             false,
             false
           ],
-          "f": 1,
+          "f": 0,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
             4,
-            10
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
           ],
           "hits": [
             false,
             false,
-            false,
             true,
+            false,
             false,
             true,
             false
           ],
           "f": 1,
           "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
-            12,
-            20,
-            28,
-            8,
-            9
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            true,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
           "level": 0
         }
       ]
@@ -4811,11 +4809,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -4824,50 +4822,50 @@
             false,
             true,
             false,
-            true
-          ],
-          "f": 1,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
             false
           ],
-          "f": 0,
+          "f": 1,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
             false,
+            false,
+            false,
             true,
-            false,
-            false,
             false,
             false,
             true
@@ -4919,11 +4917,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -4932,43 +4930,43 @@
             false,
             false,
             false,
-            false
+            true
           ],
           "f": 0,
-          "b": 0,
+          "b": 1,
           "level": 0
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
-            false,
-            false,
             true,
             false,
-            true,
+            false,
+            false,
+            false,
             false,
             false
           ],
-          "f": 2,
+          "f": 1,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -4977,13 +4975,12 @@
             false,
             false,
             false,
-            true,
+            false,
             true
           ],
           "f": 0,
-          "b": 2,
-          "level": 7,
-          "amount": 5
+          "b": 1,
+          "level": 0
         }
       ]
     },
@@ -5029,37 +5026,14 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 0,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
+            12,
+            32,
+            34,
             4,
-            10
+            8
           ],
           "hits": [
-            true,
+            false,
             false,
             false,
             true,
@@ -5067,18 +5041,41 @@
             false,
             false
           ],
-          "f": 2,
+          "f": 1,
           "b": 0,
           "level": 0
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -5086,11 +5083,11 @@
             false,
             false,
             false,
-            false,
+            true,
             false,
             false
           ],
-          "f": 0,
+          "f": 1,
           "b": 0,
           "level": 0
         }
@@ -5137,11 +5134,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             false,
@@ -5158,13 +5155,13 @@
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             true,
@@ -5181,25 +5178,25 @@
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
+            false,
+            false,
             true,
             false,
             false,
-            false,
             true,
-            false,
             false
           ],
-          "f": 2,
-          "b": 0,
+          "f": 1,
+          "b": 1,
           "level": 0
         }
       ]
@@ -5245,56 +5242,56 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
-          ],
-          "hits": [
-            false,
-            true,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            true,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            7,
-            10,
             12,
-            20,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -5353,11 +5350,11 @@
           "ticket": [
             2,
             11,
-            22,
-            25,
-            30,
-            5,
-            12
+            12,
+            32,
+            34,
+            4,
+            8
           ],
           "hits": [
             true,
@@ -5366,26 +5363,27 @@
             false,
             false,
             false,
-            false
+            true
           ],
           "f": 2,
-          "b": 0,
-          "level": 0
+          "b": 1,
+          "level": 7,
+          "amount": 5
         },
         {
           "ticket": [
-            3,
-            5,
-            6,
-            17,
-            26,
-            4,
-            10
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
           ],
           "hits": [
             false,
-            false,
             true,
+            false,
             false,
             false,
             false,
@@ -5397,12 +5395,12 @@
         },
         {
           "ticket": [
-            7,
-            10,
-            12,
-            20,
+            4,
+            5,
             28,
-            8,
+            34,
+            35,
+            6,
             9
           ],
           "hits": [
@@ -5411,15 +5409,15 @@
             false,
             false,
             false,
-            true,
+            false,
             false
           ],
           "f": 0,
-          "b": 1,
+          "b": 0,
           "level": 0
         }
       ]
     }
   ],
-  "checked": 1798510046208
+  "checked": 1798513383206
 }
