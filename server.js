@@ -64,14 +64,31 @@ function parseMoney(html,draw) {
   }
   return money;
 }
-async function check(){
-  const draws=parseList(await page(origin+'/wfzq/dlt/data'));
-  await Promise.all(draws.map(async d=>{
-    if(!d.rows.some(r=>r.level)) return;
+async function check(previous){
+  const pages=await Promise.all([1,2,3,4,5].map(async i=>parseList(await page(origin+
+    (i===1?'/wfzq/dlt/data':'/Lottery/_ListData?itemType=lo&pageIndex='+i)))));
+  const draws=pages.flat();
+  if(draws.length!==50 || draws.some((d,i)=>{
+    if(!i)return false;
+    const newer=draws[i-1];
+    return newer.date<=d.date || (newer.date.slice(0,4)===d.date.slice(0,4)
+      ? Number(newer.id)!==Number(d.id)+1 : !newer.id.endsWith('001'));
+  }))throw Error('近50期开奖数据不连续');
+  const queue=draws.filter(d=>d.rows.some(r=>r.level));
+  async function fetchPrize(d){
+    const cached=previous?.draws.find(p=>p.id===d.id && String(p.nums)===String(d.nums));
+    if(cached && d!==draws[0] && d.rows.every((r,i)=>!r.level ||
+      (r.level===cached.rows[i]?.level && cached.rows[i].amount>0 && String(r.ticket)===String(cached.rows[i].ticket)))){
+      d.rows=cached.rows;
+      return;
+    }
     try{
       const money=parseMoney(await page(d.link),d);
       for(const r of d.rows) if(r.level) r.amount=money[r.level];
     }catch(e){console.warn(d.id,e.message)}
+  }
+  await Promise.all(Array.from({length:4},async()=>{
+    while(queue.length) await fetchPrize(queue.shift());
   }));
   return {draws,checked:Date.now()};
 }
@@ -84,7 +101,7 @@ const server=http.createServer(async(req,res)=>{
   const route=req.url==='/'?'/index.html':req.url.split('?')[0];
   try{
     if(route==='/api/draws'){
-      pending??=check().finally(()=>{pending=null});
+      pending??=check(require('./draws.json')).finally(()=>{pending=null});
       const body=await pending;
       res.writeHead(200,{'Content-Type':'application/json'}).end(JSON.stringify(body));
     }else if(Object.hasOwn(types,route)){

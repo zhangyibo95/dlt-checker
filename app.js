@@ -1,5 +1,6 @@
 const $=id=>document.getElementById(id);
-const key='dlt-four-v1';
+const key='dlt-four-v2';
+let page=0,selected=0;
 const local=location.hostname==='127.0.0.1' || location.hostname==='localhost';
 let data,loading=false,offline=false;
 const pad=n=>String(n).padStart(2,'0');
@@ -13,6 +14,7 @@ function balls(nums,hits){
     '<span class="ball '+(i<5?'red':'blue')+(hits&&!hits[i]?' miss':'')+'">'+pad(n)+'</span>').join('');
 }
 function show(index){
+  selected=index;
   const d=data.draws[index], amount=total(d);
   $('view').hidden=false;
   $('badge').textContent=index?'往期核对':offline?'缓存记录':'最近已开奖';
@@ -28,17 +30,64 @@ function show(index){
     '<div class="ticket"><span class="idx">'+pad(i+1)+'</span><div class="balls">'+balls(r.ticket,r.hits)+'</div>'+
     '<div class="result '+(r.level?'win':'')+'"><b>'+(r.level?' 一二三四五六七'[r.level]+'等奖 · '+(r.amount?cash(r.amount):'待核实'):'未中奖')+
     '</b><small>命中 '+r.f+' + '+r.b+'</small></div></div>').join('');
-  $('list').replaceChildren(...data.draws.map((item,i)=>{
+  historyList();
+  for(const bar of $('bars').children)bar.setAttribute('aria-pressed',String(bar.dataset.id===d.id));
+  $('readout').textContent=describe(d);
+}
+function historyList(){
+  const list=data.draws.map((d,i)=>i).filter(i=>!$('wins').checked||total(data.draws[i])!==0);
+  const pages=Math.max(1,Math.ceil(list.length/10));
+  page=Math.max(0,Math.min(page,pages-1));
+  $('historyTitle').textContent='近 '+data.draws.length+' 期开奖';
+  $('prev').disabled=!page;
+  $('next').disabled=page>=pages-1;
+  $('counter').textContent=(page+1)+' / '+pages+' 页 · '+list.length+' 期';
+  $('list').replaceChildren(...list.slice(page*10,page*10+10).map(i=>{
+    const item=data.draws[i];
     const button=document.createElement('button'),value=total(item);
-    button.setAttribute('aria-pressed',String(i===index));
+    button.setAttribute('aria-pressed',String(i===selected));
     button.innerHTML='<b>'+item.id+' 期</b><small>'+item.date.slice(5)+'</small><span class="'+(value!==0?'hit':'')+'">'+(value===null?'待核实':value?cash(value):'未中奖')+'</span><i>›</i>';
     button.onclick=()=>{show(i);window.scrollTo(0,0)};
     return button;
   }));
+  if(!list.length)$('list').textContent='所列期次均未中奖';
+}
+$('wins').onchange=()=>{page=0;historyList()};
+$('prev').onclick=()=>{page--;historyList()};
+$('next').onclick=()=>{page++;historyList()};
+function describe(d){
+  return d.id+' 期 · '+(total(d)===null?'待核实':cash(total(d)));
+}
+function stats(){
+  const ds=data.draws, n=ds.length, values=ds.map(total);
+  const sum=values.reduce((a,b)=>a+(b||0),0), wins=values.filter(v=>v!==0).length;
+  const max=Math.max(...values), net=sum-n*12, unknown=values.includes(null);
+  $('range').textContent='近 '+n+' 期模拟统计';
+  const cells=[['累计投入',cash(n*12)],['累计奖金',unknown?'待核实':cash(sum)],
+    ['累计盈亏',unknown?'待核实':(net<0?'−':net>0?'+':'')+cash(Math.abs(net))],
+    ['中奖率',Number((wins*100/n).toFixed(1))+'%'],['最高单期奖金',unknown?'待核实':cash(max)],
+    ['当前连续未中',(wins?values.findIndex(v=>v!==0):n+'+')+' 期']];
+  $('stats').innerHTML=cells.map(([label,value])=>'<div><small>'+label+'</small><strong>'+value+'</strong></div>').join('');
+  $('start').textContent=ds.at(-1).id+' 期';
+  $('end').textContent=ds[0].id+' 期';
+  $('bars').replaceChildren(...ds.map((d,i)=>{
+    const bar=document.createElement('button'), v=values[i];
+    bar.title=describe(d);
+    bar.setAttribute('aria-label',bar.title);
+    bar.dataset.id=d.id;
+    bar.className=v===null?'pending':v?'positive':'';
+    const fill=document.createElement('span');
+    fill.style.height=v?Math.max(6,v*100/max)+'%':'5px';
+    bar.append(fill);
+    bar.onmouseenter=()=>{$('readout').textContent=bar.title};
+    bar.onmouseleave=()=>{$('readout').textContent=describe(ds[selected])};
+    bar.onclick=()=>{$('wins').checked=false;page=Math.floor(i/10);show(i);window.scrollTo(0,0)};
+    return bar;
+  }).reverse());
 }
 function render(){
   const time=new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false});
-  $('updated').textContent=(offline?'缓存于 ':'数据更新于 ')+time;
+  $('updated').textContent=(offline?'缓存于 ':'同步于 ')+time;
   $('sync').textContent='数据同步于 '+time+'（北京时间）'+(local?'':' · 定时更新，开奖后可能延迟');
   const warnings=[];
   if(offline) warnings.push('更新失败，以下为上次缓存（'+time+'），可能不是最新一期。');
@@ -48,27 +97,34 @@ function render(){
   if(data.draws[0].date<now.toISOString().slice(0,10)) warnings.push('最近一个常规开奖日的结果尚未同步，可能有延迟或休市。请核对期号。');
   if(data.draws.some(d=>total(d)===null)) warnings.push('部分奖金待核实，请查看对应的官方公告。');
   $('state').textContent=warnings.join(' ');
+  page=0;
+  $('wins').checked=false;
+  stats();
   show(0);
 }
-async function refresh(){
+async function refresh(manual=false){
   if(loading)return;
   loading=true;
   $('refresh').disabled=true;
-  $('state').textContent='正在读取开奖数据…';
+  const previous=data?.draws[0].id;
+  $('feedback').textContent='正在读取开奖数据…';
+  $('state').textContent='';
   try{
     const res=await fetch(local?'/api/draws':'./draws.json?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(22000)});
     if(!res.ok)throw Error();
     const next=await res.json();
-    if(!next.draws?.length||data&&next.draws[0].date<data.draws[0].date)throw Error();
+    if(next.draws?.length!==50||data&&next.draws[0].date<data.draws[0].date)throw Error();
     data=next;offline=false;
     try{localStorage.setItem(key,JSON.stringify(data))}catch{}
   }catch{offline=true}
   finally{loading=false;$('refresh').disabled=false}
+  $('feedback').textContent=manual&&!offline?(previous===data.draws[0].id?'暂无新一期 · 当前已发布至第 ':'已更新至第 ')+data.draws[0].id+' 期':'';
   if(data) render();
   else $('state').textContent='暂时无法获取开奖数据，请检查网络后点击刷新，或通过下方官方公告核对。';
 }
 try{data=JSON.parse(localStorage.getItem(key));if(data){offline=true;render()}}catch{data=null}
-$('refresh').addEventListener('click',refresh);
+$('refresh').lastChild.textContent='刷新数据';
+$('refresh').addEventListener('click',()=>refresh(true));
 refresh();
 window.addEventListener('pageshow',e=>{if(e.persisted)refresh()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(!data||Date.now()-data.checked>60000))refresh()});

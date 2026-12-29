@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>大乐透查奖 · 我的四注</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="./style.css">
-<script defer src="./app.js?v=2"></script>
+<link rel="stylesheet" href="./style.css?v=3">
+<script defer src="./app.js?v=3"></script>
 </head>
 <body id="dlt-board">
 <header><div class="wrap top">
@@ -14,7 +14,8 @@
 <div class="actions"><span id="updated"></span><button id="refresh"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5v6h-6M3 19v-6h6M4 9a8 8 0 0 1 14-3l3 5M20 15a8 8 0 0 1-14 3l-3-5"/></svg>刷新开奖</button></div>
 </div></header>
 <main class="wrap">
-<div id="state" role="status">正在查询江苏体彩网最新公告…</div>
+<div id="state" role="status">正在读取开奖数据…</div>
+<div id="feedback" role="status"></div>
 <div id="view" hidden>
 <section class="hero">
 <div class="draw"><div class="line"><span id="badge"></span><span id="date"></span></div>
@@ -31,10 +32,20 @@
 <div id="tickets"></div>
 <div class="legend"><i></i>实心球为命中号码 <span>前区 + 后区</span></div>
 </section>
-<section class="panel history"><div class="panelhead"><h2>近期开奖</h2><small>点击切换期号</small></div>
-<div id="list"></div></section>
+<section class="panel history"><div class="panelhead"><h2 id="historyTitle">近期开奖</h2><label><input type="checkbox" id="wins">只看中奖</label></div>
+<div id="list"></div>
+<nav><button id="prev">上一页</button><small id="counter"></small><button id="next">下一页</button></nav>
+</section>
 </div>
+<section class="panel summary">
+<div class="panelhead"><h2 id="range">模拟统计</h2><small>按每期购买 4 注计算</small></div>
+<div id="stats"></div>
+<div class="chartTitle"><strong>单期奖金趋势</strong><small id="readout"></small></div>
+<div id="bars" aria-label="点击柱形查看当期详情"></div>
+<div class="axis"><span id="start"></span><span>点击查看对应期号</span><span id="end"></span></div>
+</section>
 </div>
-<footer><div id="sync"></div>按固定 4 注模拟核对，每期 12 元。仅供参考，兑奖以实际彩票和<a href="https://api.js-lottery.com/wfzq/dlt/data" target="_blank" rel="noopener">江苏体彩公告 ↗</a>为准。</footer>
+<footer><div id="sync"></div>按固定 4 注模拟核对，每期 12 元。兑奖以实际彩票和<a href="https://api.js-lottery.com/wfzq/dlt/data" target="_blank" rel="noopener">江苏体彩公告 ↗</a>为准。
+<p>网页刷新读取已发布数据 · <a href="https://github.com/zhangyibo95/dlt-checker/actions/workflows/pages.yml" target="_blank" rel="noopener">GitHub 同步后台 ↗</a></p></footer>
 </main>
 </body></html>

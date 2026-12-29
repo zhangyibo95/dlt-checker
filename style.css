@@ -85,3 +85,38 @@ h1{font-size:24px;margin:12px 0 14px}.draw a{margin-top:15px}
 .result{display:flex;align-items:center;gap:12px}.result small{margin:0;order:-1}
 .plus{font-size:17px}.grid{gap:16px}.legend{height:48px}h2{font-size:17px}
 }
+#refresh:disabled svg{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#feedback:not(:empty){font-size:14px;color:var(--green);margin:15px 0 -8px}
+label{font-size:14px;cursor:pointer}
+input{vertical-align:middle;accent-color:var(--green);margin-right:6px}
+nav,.axis,.chartTitle{display:flex;align-items:center;justify-content:space-between}
+nav{height:48px;border-top:1px solid var(--hair)}
+nav button{color:var(--green);font-size:14px;padding:8px}
+nav button:disabled{cursor:default;opacity:.42}
+#list button{height:35px}
+.grid>.panel:first-child{display:flex;flex-direction:column}
+#tickets{flex:1;display:grid;grid-template-rows:repeat(4,1fr)}
+.summary{margin-top:22px;padding-bottom:22px}
+#stats{display:grid;grid-template-columns:repeat(6,1fr);padding:22px 0;gap:18px}
+#stats strong{display:block;font-size:24px;margin-top:4px;overflow-wrap:anywhere}
+.chartTitle{padding:16px 0;border-top:1px solid var(--hair)}
+#bars{display:flex;height:112px;background:repeating-linear-gradient(to top,#edf2ef 0 1px,transparent 1px 25%)}
+#bars button{flex:1;min-width:0;padding:0 2px;align-items:flex-end}
+#bars span{width:100%;border-radius:4px 4px 0 0;background:#cad9d5}
+#bars .positive span{background:#168870}
+#bars .pending span{background:#cb8133}
+#bars button:hover,#bars button[aria-pressed=true]{background:#def98f85}
+#bars button[aria-pressed=true] span{background:#064c41}
+.axis{font-size:12px;color:var(--muted);margin-top:9px}
+@media(max-width:950px){
+#stats{grid-template-columns:repeat(3,1fr)}
+#list button{height:39px}
+}
+@media(max-width:740px){
+.summary{margin-top:16px}
+#stats{gap:14px 6px}
+#stats strong{font-size:19px}
+#bars button{padding:0 .7px}
+#stats small{font-size:12px}
+}
