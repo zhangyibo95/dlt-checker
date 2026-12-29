@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大乐透查奖 · 我的四注</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body id="dlt-board">
+<header><div class="wrap top">
+<div class="brand"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#064c41"/><g transform="rotate(-18 20 20)"><path fill="#dcfa89" d="M7 11h26v6a3 3 0 0 0 0 6v6H7v-6a3 3 0 0 0 0-6Z"/><path d="M24 12v16" stroke="#064c41" stroke-dasharray="3 2" stroke-width="2"/><circle cx="16" cy="20" r="4" fill="#064c41"/></g></svg>大乐透查奖</div>
+<div class="actions"><span id="updated"></span><button id="refresh"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5v6h-6M3 19v-6h6M4 9a8 8 0 0 1 14-3l3 5M20 15a8 8 0 0 1-14 3l-3-5"/></svg>刷新开奖</button></div>
+</div></header>
+<main class="wrap">
+<div id="state" role="status">正在查询江苏体彩网最新公告…</div>
+<div id="view" hidden>
+<section class="hero">
+<div class="draw"><div class="line"><span id="badge"></span><span id="date"></span></div>
+<h1 id="issue"></h1>
+<div id="balls" class="balls"></div>
+<a id="source" target="_blank" rel="noopener">查看官方公告 ↗</a>
+</div>
+<div class="receipt"><div class="line"><strong>本期奖金</strong><b id="won"></b></div><div id="award"></div>
+<div class="cost">投入 ¥12 <span id="net"></span></div></div>
+</section>
+<div class="grid">
+<section class="panel">
+<div class="panelhead"><h2>我的 4 注</h2><small>单式 · 1 倍 · 全部追加</small></div>
+<div id="tickets"></div>
+<div class="legend"><i></i>实心球为命中号码 <span>前区 + 后区</span></div>
+</section>
+<section class="panel history"><div class="panelhead"><h2>近期开奖</h2><small>点击切换期号</small></div>
+<div id="list"></div></section>
+</div>
+</div>
+<footer><div id="sync"></div>按固定 4 注模拟核对，每期 12 元。仅供参考，兑奖以实际彩票和<a href="https://api.js-lottery.com/wfzq/dlt/data" target="_blank" rel="noopener">江苏体彩公告 ↗</a>为准。</footer>
+</main>
+</body></html>

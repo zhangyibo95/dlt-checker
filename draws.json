@@ -1,0 +1,1090 @@
+{
+  "draws": [
+    {
+      "date": "2026-12-28",
+      "id": "26149",
+      "nums": [
+        1,
+        15,
+        18,
+        23,
+        33,
+        6,
+        7
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148481.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "26148",
+      "nums": [
+        4,
+        10,
+        23,
+        28,
+        33,
+        4,
+        9
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148472.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "f": 0,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": "26147",
+      "nums": [
+        2,
+        17,
+        18,
+        23,
+        32,
+        5,
+        12
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148456.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "f": 1,
+          "b": 2,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "id": "26146",
+      "nums": [
+        2,
+        11,
+        15,
+        21,
+        25,
+        2,
+        12
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148443.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "f": 0,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "f": 3,
+          "b": 1,
+          "level": 6,
+          "amount": 18
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "id": "26145",
+      "nums": [
+        13,
+        16,
+        17,
+        25,
+        29,
+        1,
+        10
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148434.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "id": "26144",
+      "nums": [
+        11,
+        23,
+        24,
+        26,
+        31,
+        6,
+        12
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148422.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": "26143",
+      "nums": [
+        1,
+        4,
+        21,
+        25,
+        28,
+        6,
+        10
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148411.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "f": 0,
+          "b": 1,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "26142",
+      "nums": [
+        13,
+        23,
+        28,
+        31,
+        35,
+        3,
+        9
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148402.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "f": 1,
+          "b": 1,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": "26141",
+      "nums": [
+        1,
+        2,
+        6,
+        18,
+        34,
+        8,
+        11
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148387.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "f": 0,
+          "b": 1,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "id": "26140",
+      "nums": [
+        2,
+        4,
+        12,
+        18,
+        27,
+        5,
+        12
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148379.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            22,
+            25,
+            30,
+            5,
+            12
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "f": 1,
+          "b": 2,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            3,
+            5,
+            6,
+            17,
+            26,
+            4,
+            10
+          ],
+          "hits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 0,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            7,
+            10,
+            12,
+            20,
+            28,
+            8,
+            9
+          ],
+          "hits": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        }
+      ]
+    }
+  ],
+  "checked": 1798509196236
+}
