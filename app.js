@@ -38,7 +38,7 @@ function show(index){
 }
 function render(){
   const time=new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false});
-  $('updated').textContent=(offline?'缓存于 ':'同步于 ')+time;
+  $('updated').textContent=(offline?'缓存于 ':'数据更新于 ')+time;
   $('sync').textContent='数据同步于 '+time+'（北京时间）'+(local?'':' · 定时更新，开奖后可能延迟');
   const warnings=[];
   if(offline) warnings.push('更新失败，以下为上次缓存（'+time+'），可能不是最新一期。');
@@ -68,6 +68,7 @@ async function refresh(){
   else $('state').textContent='暂时无法获取开奖数据，请检查网络后点击刷新，或通过下方官方公告核对。';
 }
 try{data=JSON.parse(localStorage.getItem(key));if(data){offline=true;render()}}catch{data=null}
+$('refresh').addEventListener('click',refresh);
 refresh();
 window.addEventListener('pageshow',e=>{if(e.persisted)refresh()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(!data||Date.now()-data.checked>60000))refresh()});

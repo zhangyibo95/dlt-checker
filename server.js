@@ -81,7 +81,7 @@ const server=http.createServer(async(req,res)=>{
   res.setHeader('Cache-Control','no-store');
   res.setHeader('Content-Security-Policy',"default-src 'self'; object-src 'none'; frame-ancestors 'none'");
   if(req.headers.host!==new URL(url).host || req.method!=='GET'){res.writeHead(403).end();return}
-  const route=req.url==='/'?'/index.html':req.url;
+  const route=req.url==='/'?'/index.html':req.url.split('?')[0];
   try{
     if(route==='/api/draws'){
       pending??=check().finally(()=>{pending=null});
