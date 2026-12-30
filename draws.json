@@ -1,6 +1,124 @@
 {
   "draws": [
     {
+      "date": "2026-12-30",
+      "id": "26150",
+      "nums": [
+        2,
+        5,
+        23,
+        32,
+        35,
+        8,
+        9
+      ],
+      "link": "https://api.js-lottery.com/cms/post-148499.html",
+      "rows": [
+        {
+          "ticket": [
+            1,
+            29,
+            32,
+            33,
+            35,
+            2,
+            7
+          ],
+          "hits": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "f": 2,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            2,
+            11,
+            12,
+            32,
+            34,
+            4,
+            8
+          ],
+          "hits": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
+        },
+        {
+          "ticket": [
+            1,
+            2,
+            9,
+            16,
+            30,
+            2,
+            5
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "f": 1,
+          "b": 0,
+          "level": 0
+        },
+        {
+          "ticket": [
+            4,
+            5,
+            28,
+            34,
+            35,
+            6,
+            9
+          ],
+          "hits": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "f": 2,
+          "b": 1,
+          "level": 7,
+          "amount": 5
+        }
+      ],
+      "prizes": {
+        "2": 402106,
+        "3": 5000,
+        "4": 300,
+        "5": 150,
+        "6": 15,
+        "7": 5
+      }
+    },
+    {
       "date": "2026-12-28",
       "id": "26149",
       "nums": [
@@ -5730,125 +5848,7 @@
         "6": 15,
         "7": 5
       }
-    },
-    {
-      "date": "2026-09-02",
-      "id": "26100",
-      "nums": [
-        2,
-        6,
-        11,
-        15,
-        31,
-        7,
-        8
-      ],
-      "link": "https://api.js-lottery.com/cms/post-147811.html",
-      "rows": [
-        {
-          "ticket": [
-            1,
-            29,
-            32,
-            33,
-            35,
-            2,
-            7
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 0,
-          "b": 1,
-          "level": 0
-        },
-        {
-          "ticket": [
-            2,
-            11,
-            12,
-            32,
-            34,
-            4,
-            8
-          ],
-          "hits": [
-            true,
-            true,
-            false,
-            false,
-            false,
-            false,
-            true
-          ],
-          "f": 2,
-          "b": 1,
-          "level": 7,
-          "amount": 5
-        },
-        {
-          "ticket": [
-            1,
-            2,
-            9,
-            16,
-            30,
-            2,
-            5
-          ],
-          "hits": [
-            false,
-            true,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 1,
-          "b": 0,
-          "level": 0
-        },
-        {
-          "ticket": [
-            4,
-            5,
-            28,
-            34,
-            35,
-            6,
-            9
-          ],
-          "hits": [
-            false,
-            false,
-            false,
-            false,
-            false,
-            false,
-            false
-          ],
-          "f": 0,
-          "b": 0,
-          "level": 0
-        }
-      ],
-      "prizes": {
-        "1": 12120374,
-        "2": 233647,
-        "3": 5000,
-        "4": 300,
-        "5": 150,
-        "6": 15,
-        "7": 5
-      }
     }
   ],
-  "checked": 1798513611200
+  "checked": 1798647385973
 }
